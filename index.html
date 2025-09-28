@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Copilot Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="server-info">
+      <img src="https://cdn-icons-png.flaticon.com/512/5968/5968756.png" class="server-icon">
+      <h2>Test Server</h2>
+    </div>
+    <nav>
+      <button class="tab-button active" data-tab="lobby">Lobby</button>
+      <button class="tab-button" data-tab="settings">Settings</button>
+      <button class="tab-button" data-tab="maps">Maps</button>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="content">
+    <!-- Lobby Tab -->
+    <section class="tab-content active" id="lobby">
+      <h3>Create New Lobby</h3>
+
+      <!-- Lobby Name Card -->
+      <div class="card">
+        <label>Lobby Name</label>
+        <input type="text" placeholder="Enter lobby name">
+      </div>
+
+      <!-- Reg Time Card -->
+      <div class="card expandable">
+        <label>Registration Time</label>
+        <div class="options" id="reg-grid">
+          <!-- Times inserted by JS -->
+        </div>
+      </div>
+
+      <!-- Access Role Card -->
+      <div class="card expandable">
+        <label>Access Role</label>
+        <div class="options">
+          <button class="option">@everyone</button>
+          <button class="option">Player</button>
+          <button class="option">VIP</button>
+        </div>
+      </div>
+
+      <!-- Staff Role Card -->
+      <div class="card expandable">
+        <label>Staff Role</label>
+        <div class="options">
+          <button class="option">Moderator</button>
+          <button class="option">Helper</button>
+        </div>
+      </div>
+
+      <!-- Admin Role Card -->
+      <div class="card expandable">
+        <label>Admin Role</label>
+        <div class="options">
+          <button class="option">Admin</button>
+          <button class="option">Owner</button>
+        </div>
+      </div>
+
+      <!-- Map Template Card -->
+      <div class="card expandable" id="map-card">
+        <label>Map Template</label>
+        <div class="options">
+          <button class="option">Default Map</button>
+          <button class="option">Zone Map</button>
+          <button class="option" id="custom-map-btn">Custom Map</button>
+        </div>
+        <div class="extra" id="custom-map-extra">
+          <input type="text" placeholder="Custom map name">
+          <input type="file">
+        </div>
+      </div>
+
+      <!-- Priority Registration Card -->
+      <div class="card expandable" id="priority-card">
+        <label>Priority Registration Order</label>
+        <div class="options" id="priority-container">
+          <div class="priority-row">
+            <select>
+              <option>VIP</option>
+              <option>Streamer</option>
+              <option>Player</option>
+            </select>
+          </div>
+        </div>
+        <button id="add-priority" class="secondary-btn">➕ Add Role</button>
+      </div>
+
+      <button class="primary-btn">✅ Create Lobby</button>
+    </section>
+
+    <!-- Settings Tab -->
+    <section class="tab-content" id="settings">
+      <h3>Settings</h3>
+      <p>Server settings go here.</p>
+    </section>
+
+    <!-- Maps Tab -->
+    <section class="tab-content" id="maps">
+      <h3>Maps</h3>
+      <p>Map customization goes here.</p>
+    </section>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
